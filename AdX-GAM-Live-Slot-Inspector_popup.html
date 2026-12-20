@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdX & GAM Live Slot Inspector</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="creator-banner">
+    <span class="pulse-dot"></span>
+    <span>Created by <strong>Md Ariful Islam Fahad</strong> | Amplify Creative LLC</span>
+  </div>
+
+  <header class="app-header">
+    <div class="brand">
+      <div class="logo-box">AC</div>
+      <div>
+        <h1>AdX & GAM Slot Inspector</h1>
+        <p>Live Programmatic Ad Unit Debugger</p>
+      </div>
+    </div>
+    <button id="scanBtn" class="btn-scan" title="Re-scan Active Tab">↻ Scan</button>
+  </header>
+
+  <section class="summary-grid">
+    <div class="stat-card">
+      <span class="stat-value" id="totalCount">0</span>
+      <span class="stat-label">Total Slots</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value cyan" id="adxCount">0</span>
+      <span class="stat-label">AdX / GAM</span>
+    </div>
+    <div class="stat-card">
+      <span class="stat-value gold" id="adsenseCount">0</span>
+      <span class="stat-label">AdSense</span>
+    </div>
+  </section>
+
+  <section class="toolbar">
+    <span class="section-title">Detected Ad Slots on Page</span>
+    <button id="highlightBtn" class="btn-outline">🎯 Highlight on Page</button>
+  </section>
+
+  <main id="slotsContainer" class="slots-list">
+    <div class="empty-state">Scanning active webpage for Google AdX & AdSense slots...</div>
+  </main>
+
+  <footer class="app-footer">
+    <span>Amplify Creative LLC • Sheridan, WY</span>
+    <button id="exportJsonBtn" class="link-btn">Export JSON</button>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "AdX & GAM Live Slot Inspector — Amplify Creative LLC",
+  "version": "1.0.0",
+  "description": "Real-time Google AdX 360, Google Ad Manager (GPT), and AdSense live slot inspector, size detector & lazy-load auditor. Engineered by Md Ariful Islam Fahad.",
+  "author": "Md Ariful Islam Fahad - Amplify Creative LLC",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AdX & GAM Live Slot Inspector"
+  }
+}
